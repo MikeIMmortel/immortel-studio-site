@@ -2,6 +2,16 @@
   "projects" : [
     {
       "photos" : [
+        "images\/wasmeubel\/01.jpg",
+        "images\/wasmeubel\/02-render.jpg",
+        "images\/wasmeubel\/03.jpg"
+      ],
+      "slug" : "wasmeubel",
+      "summary" : "Wasmeubel op maat voor een smalle bijkeuken. Wasmachine en droger staan boven elkaar, met daartussen een uittrekplateau. In de smalle kasten links en rechts is plek voor wasmiddel, strijkijzer en strijkplank, en bovenin is extra bergruimte. Uitgevoerd in Thermopal U12074 SD Mud, met passtroken strak tegen muren en plafond.",
+      "title" : "Wasmeubel"
+    },
+    {
+      "photos" : [
         "images\/buitenkeuken\/01.jpg",
         "images\/buitenkeuken\/02-render.jpg",
         "images\/buitenkeuken\/03-render.jpg",
